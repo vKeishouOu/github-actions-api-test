@@ -1,0 +1,4 @@
+node_modules/
+test-results.json
+api-test-report.json
+test-output.log
